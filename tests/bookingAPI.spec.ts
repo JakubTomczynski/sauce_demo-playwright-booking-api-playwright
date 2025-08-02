@@ -1,7 +1,7 @@
 import { test, request } from '@playwright/test';
 import { BookingApi } from '../pages/api/bookingHelper';
 
-test.only('Create, update and delete booking via API', async ({ request }) => {
+test('Create, update and delete booking via API', async ({ request }) => {
   const api = new BookingApi(request);
   const token = await api.getAuthToken();
 
